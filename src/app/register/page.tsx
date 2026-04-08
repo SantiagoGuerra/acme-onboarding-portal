@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 
 export default function RegisterPage() {
   const router = useRouter();
@@ -149,6 +150,18 @@ export default function RegisterPage() {
             {isLoading ? "Creating account..." : "Create Account"}
           </button>
         </form>
+
+        <div className="mt-6 text-center">
+          <p className="text-sm text-gray-600">
+            Already have an account?{" "}
+            <Link
+              href="/login"
+              className="font-medium text-cyan-600 hover:text-cyan-700"
+            >
+              Sign in
+            </Link>
+          </p>
+        </div>
       </div>
     </main>
   );
