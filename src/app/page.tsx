@@ -10,12 +10,20 @@ export default function Home() {
         <p className="mb-8 text-lg text-gray-600">
           Get started with your account in just a few steps.
         </p>
-        <Link
-          href="/register"
-          className="inline-block rounded-lg bg-cyan-600 px-8 py-3 text-lg font-semibold text-white transition hover:bg-cyan-700"
-        >
-          Get Started
-        </Link>
+        <div className="flex flex-col gap-4 sm:flex-row sm:justify-center">
+          <Link
+            href="/register"
+            className="inline-block rounded-lg bg-cyan-600 px-8 py-3 text-lg font-semibold text-white transition hover:bg-cyan-700"
+          >
+            Get Started
+          </Link>
+          <Link
+            href="/login"
+            className="inline-block rounded-lg border-2 border-cyan-600 px-8 py-3 text-lg font-semibold text-cyan-600 transition hover:bg-cyan-50"
+          >
+            Sign In
+          </Link>
+        </div>
       </div>
     </main>
   );

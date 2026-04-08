@@ -30,6 +30,17 @@ export interface ValidateEmailResponse {
   error?: string;
 }
 
+export interface LoginRequest {
+  email: string;
+  password: string;
+}
+
+export interface LoginResponse {
+  success: boolean;
+  data?: { userId: string; name: string; email: string };
+  error?: string;
+}
+
 export type UserRole =
   | "engineer"
   | "designer"
